@@ -1,0 +1,95 @@
+<html>
+<body>
+<pre>
+<h1>�Vision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ��Vision V5.38.0.0
+Copyright (C) 2022 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: dsv Z88666J, HP Inc., LIC=8MZI6-DC26K-IN8A7-EBHMK-ARN7B-53XEP
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Professional  Version: 5.38.0.0
+Toolchain Path:  D:\keil_538_new\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 7 (build 960)
+Assembler:       Armasm.exe V5.06 update 7 (build 960)
+Linker/Locator:  ArmLink.exe V5.06 update 7 (build 960)
+Library Manager: ArmAr.exe V5.06 update 7 (build 960)
+Hex Converter:   FromElf.exe V5.06 update 7 (build 960)
+CPU DLL:         SARMCM3.DLL V5.38.0.0
+Dialog DLL:      DCM.DLL V1.17.5.0
+Target DLL:      Segger\JL2CM3.dll V2.99.42.0
+Dialog DLL:      TCM.DLL V1.56.4.0
+ 
+<h2>Project:</h2>
+C:\publicshare\aaastm32_project\door_lock\door_lock_1.4\USER\stm32_project.uvprojx
+Project File Date:  06/06/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\keil_538_new\ARM\ARMCC\Bin'
+Build target 'PROJECT'
+compiling key.c...
+..\MYM4_LIB\key\key.c(198): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "u8 *"
+  	OLED_ShowString(10, 4, buf, 16);
+..\MYM4_LIB\key\key.c(216): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "u8 *"
+  				OLED_ShowString(10, 4, buf, 16);
+..\MYM4_LIB\key\key.c(236): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "u8 *"
+  					OLED_ShowString(10, 4, buf, 16);
+..\MYM4_LIB\key\key.c(257): warning:  #167-D: argument of type "uint8_t *" is incompatible with parameter of type "int8_t *"
+  					ps_ret = MY_LIB_CmpArray(ps_buf, ps_input, 4);
+..\MYM4_LIB\key\key.c(257): warning:  #167-D: argument of type "uint8_t *" is incompatible with parameter of type "int8_t *"
+  					ps_ret = MY_LIB_CmpArray(ps_buf, ps_input, 4);
+..\MYM4_LIB\key\key.c(277): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "u8 *"
+  				OLED_ShowString(10, 4, buf, 16);
+..\MYM4_LIB\key\key.c(283): warning:  #1-D: last line of file ends without a newline
+  }
+..\MYM4_LIB\key\key.c: 7 warnings, 0 errors
+compiling main.c...
+..\MYM4_LIB\ZW101\zw101.h(42): warning:  #1-D: last line of file ends without a newline
+  #endif
+main.c(477): warning:  #870-D: invalid multibyte character sequence
+          printf("\r\n[系统] 暂停指纹验证，进入录入模�?...\r\n");
+main.c(490): warning:  #870-D: invalid multibyte character sequence
+              printf("当前指纹总数�?%d\r\n", id_total);
+main.c(498): warning:  #870-D: invalid multibyte character sequence
+                  printf("指纹录入成功！新ID�?%d\r\n", id_total + 1);
+main.c(570): warning:  #870-D: invalid multibyte character sequence
+                  printf("指纹验证成功！用户ID�?%d\r\n", id);
+main.c(645): warning:  #870-D: invalid multibyte character sequence
+          printf("\r\n[系统] 暂停指纹验证，进入删除模�?...\r\n");
+main.c(666): warning:  #870-D: invalid multibyte character sequence
+          printf("当前指纹总数�?%d\r\n", id_total);
+main.c(699): warning:  #870-D: invalid multibyte character sequence
+                              printf("�? 所有指纹已清空！\r\n");
+main.c(705): warning:  #870-D: invalid multibyte character sequence
+                              printf("�? 清空指纹失败！\r\n");
+main.c(731): warning:  #870-D: invalid multibyte character sequence
+          printf("[系统] 退出修改密码模式，恢复密码开�?...\r\n");
+main.c(735): warning:  #1-D: last line of file ends without a newline
+  }
+main.c(630): warning:  #177-D: variable "id_to_delete"  was declared but never referenced
+      uint16_t id_to_delete;      /* 要删除的指纹ID */
+main.c(633): warning:  #177-D: variable "input_index"  was declared but never referenced
+      uint8_t input_index = 0;    /* 输入缓冲索引 */
+main.c(634): warning:  #177-D: variable "input_buf"  was declared but never referenced
+      char input_buf[4] = {0};    /* ID输入缓冲�? */
+main.c: 14 warnings, 0 errors
+linking...
+Program Size: Code=30388 RO-data=2664 RW-data=1184 ZI-data=86104  
+FromELF: creating hex file...
+"..\OBJ\stm32_project.axf" - 0 Error(s), 21 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: Keil
+                http://www.keil.com/pack/Keil.STM32F4xx_DFP.1.0.8.pack
+                Keil.STM32F4xx_DFP.1.0.8
+                STMicroelectronics STM32F4 Series Device Support, Drivers and Examples
+
+<h2>Collection of Component include folders:</h2>
+  D:/keil_538_new_data/Keil/STM32F4xx_DFP/1.0.8/Device/Include
+
+<h2>Collection of Component Files used:</h2>
+Build Time Elapsed:  00:00:01
+</pre>
+</body>
+</html>
